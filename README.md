@@ -2,6 +2,13 @@
 
 Local marketplace for homeowners and trusted craftsmen in construction and home repair.
 
+[![Status](https://img.shields.io/badge/status-MVP%20testing-blue)](./docs/investor-one-pager.md)
+[![Stack](https://img.shields.io/badge/stack-Next.js%20%7C%20Supabase%20%7C%20Postgres-black)](./docs/stack.md)
+[![Security](https://img.shields.io/badge/security-RLS%20%7C%20OTP%20%7C%20Secure%20Routes-green)](./docs/security.md)
+
+Radar Meseriași is a product for a familiar local problem:
+people need trustworthy craftsmen quickly, and craftsmen need to see nearby work before the opportunity disappears.
+
 ## Why it exists
 
 Radar Meseriași did not start as a theory.
@@ -24,6 +31,19 @@ In simple terms:
 - relevant craftsmen discover it
 - both sides can communicate in one place
 - the platform supports identity, trust, and follow-through
+
+## Quick links
+
+- [Investor one-pager](./docs/investor-one-pager.md)
+- [Architecture overview](./docs/architecture.md)
+- [Technology stack](./docs/stack.md)
+- [Security overview](./docs/security.md)
+- [Demo script](./docs/demo-script.md)
+- [FAQ](./docs/faq.md)
+
+## Product screenshot
+
+![Radar Meseriași homepage](./assets/screenshots/homepage.png)
 
 ## Core product flows
 
