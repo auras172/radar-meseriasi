@@ -1,47 +1,38 @@
 # Radar Meseriași
 
-Local services marketplace for construction and home repair.
+Local marketplace for homeowners and trusted craftsmen in construction and home repair.
 
-Radar Meseriași connects homeowners with nearby craftsmen
-(electricians, plumbers, builders, installers) using a location-based system.
+## Why it exists
 
-## Vision
+Radar Meseriași did not start as a theory.
+It comes from years of real work in construction, where the same problem appeared again and again:
+people constantly asked for a good electrician, plumber, installer, or builder, and most of those requests were handled through scattered phone calls, forwarded messages, and personal recommendations.
 
-Make finding reliable craftsmen as easy as detecting objects on a radar.
+That behavior already exists.
+People already search locally and rely on trust.
+Radar Meseriași is meant to give that behavior proper infrastructure:
+- a place to publish work clearly
+- a way for nearby craftsmen to see it quickly
+- a structured way to respond, communicate, and build reputation
 
-## Problem
+## What it does
 
-Homeowners struggle to find trusted craftsmen quickly.
-Craftsmen lose work because they don't see nearby job opportunities.
+Radar Meseriași connects homeowners with nearby craftsmen for local repair, installation, and construction work.
 
-Local service discovery is still fragmented:
-- recommendations are inconsistent
-- response times are slow
-- trust is hard to establish
-- nearby demand and nearby supply often miss each other
-
-## Solution
-
-Radar Meseriași acts as a local detection system:
-homeowners publish jobs, craftsmen nearby can respond instantly.
-
-The platform is designed to reduce friction on both sides:
-- homeowners can describe a need fast
-- craftsmen can discover relevant local jobs
+In simple terms:
+- a homeowner publishes a job
+- relevant craftsmen discover it
 - both sides can communicate in one place
-- trust can be built through identity, history, and reviews
+- the platform supports identity, trust, and follow-through
 
-## Core Features
+## Core product flows
 
-- Local job posting
-- Craftsman discovery
-- Messaging system
-- Reviews and trust system
-- SMS verification (Twilio)
-- Secure authentication
-- Location based matching
+- Homeowner posts a job with the relevant details.
+- Nearby craftsmen discover available work in their area.
+- Craftsmen respond to opportunities that match their trade.
+- Homeowner and craftsman continue through messaging, trust signals, and response history.
 
-## Technology Stack
+## Technology stack
 
 ### Frontend
 - Next.js (App Router)
@@ -58,79 +49,34 @@ The platform is designed to reduce friction on both sides:
 - Stripe (planned)
 - Vercel deployment
 
-## Security Principles
+## Security principles
 
-- Row Level Security
-- Secure API routes
+- Row Level Security for data access boundaries
+- Secure API routes with server-side validation
 - OTP phone verification
-- CSP headers
-- Input validation
+- Input validation on user-facing flows
+- CSP headers and defensive browser protections
 
-The platform is being built with security as part of product design, not as an afterthought.
+Security is treated as a platform requirement, not as a post-launch add-on.
 
-## Architecture Overview
+## Current status
 
-High-level system structure:
-
-```text
-Client (Next.js)
-        ↓
-API Routes
-        ↓
-Supabase (Postgres + Auth + RLS)
-```
-
-At a high level:
-- users interact through a web application
-- application routes handle business logic and validation
-- Supabase manages authentication, persistence, and database access policies
-
-More details are available in [docs/architecture.md](./docs/architecture.md).
-
-## Repository Guide
-
-- [Architecture](./docs/architecture.md)
-- [Technology Stack](./docs/stack.md)
-- [Security Overview](./docs/security.md)
-- [Demo Script](./docs/demo-script.md)
-- [Investor FAQ](./docs/faq.md)
-
-## Development Model
-
-AI-assisted engineering workflow:
-
-- Codex (implementation)
-- Claude (architecture & review)
-- Gemini (adversarial security review)
-
-This workflow is used to improve speed while preserving review discipline and explicit verification.
-
-## Status
-
-MVP in development.
+MVP in active testing before public launch.
 
 Current focus:
-- reliable core marketplace flows
-- secure authentication
-- messaging and trust primitives
+- stable core marketplace flows
+- secure authentication and verification
+- messaging and trust basics
 - launch readiness
 
-## Future Roadmap
+## Future direction
 
-- beta launch
-- local liquidity
-- craftsman professional tools
-- regional expansion
+- stronger professional tools for craftsmen
+- deeper local liquidity in target markets
+- better operational workflows for homeowners
+- regional expansion after the local loop is proven
 
-## Demo Use
+## Repository scope
 
-This repository can be used as a public showcase for:
-- investor conversations
-- partner introductions
-- technical overview sharing
-- architecture walkthroughs without exposing private code
-
-## Repository Scope
-
-This public repository is documentation only.
-It does not contain private application source code, credentials, deployment configuration, or internal infrastructure details.
+This public repository contains documentation only.
+It does not include private source code, secrets, deployment configuration, or internal infrastructure details.
