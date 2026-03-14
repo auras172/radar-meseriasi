@@ -87,6 +87,14 @@ At a high level:
 
 More details are available in [docs/architecture.md](./docs/architecture.md).
 
+## Repository Guide
+
+- [Architecture](./docs/architecture.md)
+- [Technology Stack](./docs/stack.md)
+- [Security Overview](./docs/security.md)
+- [Demo Script](./docs/demo-script.md)
+- [Investor FAQ](./docs/faq.md)
+
 ## Development Model
 
 AI-assisted engineering workflow:
@@ -113,6 +121,14 @@ Current focus:
 - local liquidity
 - craftsman professional tools
 - regional expansion
+
+## Demo Use
+
+This repository can be used as a public showcase for:
+- investor conversations
+- partner introductions
+- technical overview sharing
+- architecture walkthroughs without exposing private code
 
 ## Repository Scope
 
