@@ -1,58 +1,72 @@
 # Radar Meseriași
 
-Local marketplace for homeowners and trusted craftsmen in construction and home repair.
+Digital infrastructure for local construction work.
 
 [![Status](https://img.shields.io/badge/status-MVP%20testing-blue)](./docs/investor-one-pager.md)
 [![Stack](https://img.shields.io/badge/stack-Next.js%20%7C%20Supabase%20%7C%20Postgres-black)](./docs/stack.md)
 [![Security](https://img.shields.io/badge/security-RLS%20%7C%20OTP%20%7C%20Secure%20Routes-green)](./docs/security.md)
 
-Radar Meseriași is a product for a familiar local problem:
-people need trustworthy craftsmen quickly, and craftsmen need to see nearby work before the opportunity disappears.
+Radar Meseriași is built around a simple observation from the real construction market:
+people are always looking for a reliable electrician, plumber, installer, or builder, but the process is still handled through phone calls, forwarded contacts, and inconsistent recommendations.
 
-## Why it exists
+## The Problem
 
-Radar Meseriași did not start as a theory.
-It comes from years of real work in construction, where the same problem appeared again and again:
-people constantly asked for a good electrician, plumber, installer, or builder, and most of those requests were handled through scattered phone calls, forwarded messages, and personal recommendations.
+Finding reliable craftsmen for renovation or construction work is difficult.
 
-That behavior already exists.
-People already search locally and rely on trust.
-Radar Meseriași is meant to give that behavior proper infrastructure:
-- a place to publish work clearly
-- a way for nearby craftsmen to see it quickly
-- a structured way to respond, communicate, and build reputation
+The main issues are:
+- trust
+- reputation
+- response time
+- a fragmented local market
 
-## What it does
+Property owners often do not know who is available nearby.
+Craftsmen lose jobs because they hear about them too late or not at all.
 
-Radar Meseriași connects homeowners with nearby craftsmen for local repair, installation, and construction work.
+## The Solution
 
-In simple terms:
-- a homeowner publishes a job
-- relevant craftsmen discover it
-- both sides can communicate in one place
-- the platform supports identity, trust, and follow-through
+Radar Meseriași connects property owners with nearby craftsmen.
 
-## Quick links
+The platform is designed around a few core ideas:
+- a local job radar
+- a reputation layer
+- transparent communication
+- future escrow and trust mechanisms
 
-- [Investor one-pager](./docs/investor-one-pager.md)
-- [Architecture overview](./docs/architecture.md)
-- [Technology stack](./docs/stack.md)
-- [Security overview](./docs/security.md)
-- [Demo script](./docs/demo-script.md)
-- [FAQ](./docs/faq.md)
+This is not about inventing a new behavior.
+It is about giving an existing market a proper digital layer.
 
-## Product screenshot
+## How it Works
+
+1. Owner posts a job
+2. Local craftsmen see nearby work
+3. Craftsmen send bids
+4. Platform manages communication and reputation
+
+## Screenshots
 
 ![Radar Meseriași homepage](./assets/screenshots/homepage.png)
 
-## Core product flows
+## Architecture Overview
 
-- Homeowner posts a job with the relevant details.
-- Nearby craftsmen discover available work in their area.
-- Craftsmen respond to opportunities that match their trade.
-- Homeowner and craftsman continue through messaging, trust signals, and response history.
+Radar Meseriași follows a marketplace model:
+- owners create local demand by posting jobs
+- craftsmen respond based on trade and local relevance
+- the platform keeps communication and response history in one place
 
-## Technology stack
+The trust layer is built through:
+- account verification
+- phone verification
+- structured interactions
+- future reviews and reputation signals
+
+Security is treated as a core product requirement:
+- Row Level Security at the data layer
+- secure API routes
+- OTP verification
+- input validation
+- CSP and defensive browser protections
+
+## Technology Stack
 
 ### Frontend
 - Next.js (App Router)
@@ -69,34 +83,54 @@ In simple terms:
 - Stripe (planned)
 - Vercel deployment
 
-## Security principles
+## Why Now
 
-- Row Level Security for data access boundaries
-- Secure API routes with server-side validation
-- OTP phone verification
-- Input validation on user-facing flows
-- CSP headers and defensive browser protections
+Construction services remain highly fragmented, while user expectations for speed and reliability are much higher than they were a few years ago.
 
-Security is treated as a platform requirement, not as a post-launch add-on.
+A digital trust layer can change how local service work is discovered, evaluated, and awarded.
 
-## Current status
+## Current Status
 
-MVP in active testing before public launch.
+- Product in development
+- Marketplace architecture designed
+- Security-first architecture
+- Built with a modern web stack
+- MVP in active testing before public launch
 
-Current focus:
-- stable core marketplace flows
-- secure authentication and verification
-- messaging and trust basics
-- launch readiness
+## Roadmap
 
-## Future direction
+- launch the first public beta
+- validate local marketplace liquidity
+- add stronger professional tools for craftsmen
+- expand region by region after local demand/supply loops are proven
 
-- stronger professional tools for craftsmen
-- deeper local liquidity in target markets
-- better operational workflows for homeowners
-- regional expansion after the local loop is proven
+## Development Philosophy
 
-## Repository scope
+- security before scale
+- small, reviewable iterations
+- evidence-based engineering
+- clear trust boundaries between client, API, and database
 
-This public repository contains documentation only.
+## Founder
+
+Aurăș Giulean  
+30+ years in the construction and renovation industry.
+
+Radar Meseriași comes from direct exposure to how local work is actually found, negotiated, and delivered in the field.
+
+## Links
+
+- LinkedIn: to be added
+- Platform: [app.radarmeseriasi.ro](https://app.radarmeseriasi.ro/)
+- Investor one-pager: [docs/investor-one-pager.md](./docs/investor-one-pager.md)
+- Architecture: [docs/architecture.md](./docs/architecture.md)
+- Stack: [docs/stack.md](./docs/stack.md)
+- Security: [docs/security.md](./docs/security.md)
+
+## Repository Scope
+
+This is not the production repository.
+
+This public repository is a project overview only.
+It contains documentation, architecture, and product context.
 It does not include private source code, secrets, deployment configuration, or internal infrastructure details.
